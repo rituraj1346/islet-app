@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Islet — a little island for your desktop</title>
+<meta name="description" content="Islet puts a tidy island at the top of your screen: music, lyrics, focus timer, notes, quick controls, and file sharing to your phone.">
+<style>
+  :root{color-scheme:dark}
+  *{box-sizing:border-box;margin:0}
+  body{font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:#f5f5f7;min-height:100vh;
+    background:radial-gradient(130% 90% at 82% -10%,#2a2350 0,transparent 55%),radial-gradient(90% 60% at -10% 110%,#3a1f2e 0,transparent 55%),#0b0b10;
+    padding:56px 20px 64px;display:flex;align-items:center;justify-content:center}
+  .wrap{max-width:640px;text-align:center}
+  .logo{width:84px;height:84px;border-radius:26px;margin:0 auto 26px;
+    background:linear-gradient(135deg,#0a84ff,#a05cff);display:grid;place-items:center;font-size:42px;
+    box-shadow:0 18px 60px #0a84ff44}
+  h1{font-size:40px;font-weight:800;letter-spacing:-.02em;margin-bottom:12px}
+  .lead{font-size:18px;color:#c7c7cc;margin-bottom:34px}
+  .btn{display:inline-flex;align-items:center;gap:12px;background:#f5f5f7;color:#000;text-decoration:none;font-weight:700;
+    font-size:17px;padding:16px 30px;border-radius:999px;transition:transform .12s ease,box-shadow .2s ease;box-shadow:0 10px 36px #ffffff22}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 16px 46px #ffffff33}
+  .btn svg{width:22px;height:22px}
+  .meta{margin-top:16px;color:#8e8e93;font-size:13.5px}
+  .feats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:46px 0 0;text-align:left}
+  .feat{background:#1c1c1ecc;border:1px solid #ffffff14;border-radius:16px;padding:16px 18px;backdrop-filter:blur(18px)}
+  .feat b{display:block;font-size:15px;margin-bottom:3px}
+  .feat span{color:#98989d;font-size:13.5px}
+  footer{margin-top:40px;color:#636366;font-size:13px}
+  footer a{color:#8e8e93}
+  @media(max-width:520px){h1{font-size:30px}.lead{font-size:16px}.feats{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="logo">◐</div>
+  <h1>Islet</h1>
+  <p class="lead">A tidy little island at the top of your screen — music &amp; lyrics, a focus timer, notes, quick controls, and instant file sharing to your phone.</p>
+
+  <a class="btn" id="download" href="#">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg>
+    Download for Windows
+  </a>
+  <div class="meta">Free · Windows 10 &amp; 11 (64-bit) · nothing else to install</div>
+
+  <div class="feats">
+    <div class="feat"><b>🎵 Music &amp; Party mode</b><span>See what's playing with a glowing spectrum ring and smooth, synced lyrics.</span></div>
+    <div class="feat"><b>📤 Share to phone</b><span>Drop files in and scan a QR code — they download on any device on your Wi-Fi.</span></div>
+    <div class="feat"><b>⏱ Focus &amp; notes</b><span>A quick countdown timer and a scratch pad, always a glance away.</span></div>
+    <div class="feat"><b>⚡ Quick controls</b><span>Volume, brightness, lock, screenshot and more, from the island.</span></div>
+  </div>
+
+  <footer>
+    Having trouble? Open the <a id="releases" href="#">all downloads</a> page.<br>
+    Windows may warn that the app is from an unknown publisher — choose <b>More info → Run anyway</b>.
+  </footer>
+</div>
+
+<script>
+  // Work out "owner/repo" from the GitHub Pages address, so the button always points
+  // at this site's own latest release — no editing needed.
+  (function () {
+    var host = location.hostname;              // e.g. rituraj1346.github.io
+    var owner = host.split('.')[0];
+    var seg = location.pathname.split('/').filter(Boolean);
+    var repo = (seg.length && !host.endsWith('github.io') ) ? seg[0]
+             : (seg.length ? seg[0] : owner + '.github.io');
+    // On USER.github.io/REPO/, repo = first path segment. On a user root site, repo = USER.github.io.
+    if (host.endsWith('github.io') && seg.length) repo = seg[0];
+    else if (host.endsWith('github.io')) repo = owner + '.github.io';
+    var base = 'https://github.com/' + owner + '/' + repo;
+    document.getElementById('download').href = base + '/releases/latest/download/Islet-Setup.exe';
+    document.getElementById('releases').href = base + '/releases/latest';
+  })();
+</script>
+</body>
+</html>
