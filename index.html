@@ -51,7 +51,7 @@
   </div>
 
   <footer>
-    Having trouble? Open the <a id="releases" href="#">all downloads</a> page.<br>
+    Having trouble? Open the <a id="releases" href="#">project page</a>.<br>
     Windows may warn that the app is from an unknown publisher — choose <b>More info → Run anyway</b>.
   </footer>
 </div>
@@ -60,17 +60,11 @@
   // Work out "owner/repo" from the GitHub Pages address, so the button always points
   // at this site's own latest release — no editing needed.
   (function () {
-    var host = location.hostname;              // e.g. rituraj1346.github.io
-    var owner = host.split('.')[0];
-    var seg = location.pathname.split('/').filter(Boolean);
-    var repo = (seg.length && !host.endsWith('github.io') ) ? seg[0]
-             : (seg.length ? seg[0] : owner + '.github.io');
-    // On USER.github.io/REPO/, repo = first path segment. On a user root site, repo = USER.github.io.
-    if (host.endsWith('github.io') && seg.length) repo = seg[0];
-    else if (host.endsWith('github.io')) repo = owner + '.github.io';
-    var base = 'https://github.com/' + owner + '/' + repo;
-    document.getElementById('download').href = base + '/releases/latest/download/Islet-Setup.exe';
-    document.getElementById('releases').href = base + '/releases/latest';
+    // The installer sits right next to this page, so the button works on GitHub Pages
+    // and the raw link works even before Pages is turned on.
+    document.getElementById('download').href = 'https://github.com/rituraj1346/islet-app/raw/main/Islet-Setup.exe';
+    var r = document.getElementById('releases');
+    if (r) r.href = 'https://github.com/rituraj1346/islet-app';
   })();
 </script>
 </body>
