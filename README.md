@@ -30,6 +30,15 @@ Free · Windows 10 & 11 (64-bit) · nothing else to install.
 - **Performance** — live CPU / GPU / memory usage, handy during games.
 - **Battery bar** — a thin gauge on the pill’s edge (and a downloading indicator).
 
+## Screenshots
+
+![Islet Party mode — a spectrum ring around the cover with kinetic lyrics and edge light](docs/party.png)
+
+| | |
+|---|---|
+| **Music card** — now playing, with a heart and a synced lyric line<br>![Music card](docs/home.png) | **Quick controls** — everything a tap away<br>![Quick controls](docs/quick.png) |
+| **Share to phone** — a QR code and link, nothing uploaded<br>![Share to phone](docs/share.png) | **Custom focus timer**<br>![Custom focus timer](docs/focus.png) |
+
 ## License
 
 Copyright © 2026 Rituraj Deka. All rights reserved. Islet is proprietary software, free for
