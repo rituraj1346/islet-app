@@ -14,12 +14,19 @@ Music &amp; lyrics · focus timer · notes · quick controls · per-app volume m
 
 ![Windows](https://img.shields.io/badge/Windows-10_&_11_(64--bit)-555?logo=windows&logoColor=white)
 ![Price](https://img.shields.io/badge/Price-Free-30D158)
-![Version](https://img.shields.io/badge/Version-1.7.1-0A84FF)
+![Version](https://img.shields.io/badge/Version-1.7.2-0A84FF)
 ![License](https://img.shields.io/badge/License-Proprietary-FFD60A)
 
 </div>
 
 ---
+
+
+## ▶ Watch the demo
+
+https://github.com/rituraj1346/islet-app/raw/main/docs/islet-demo.mp4
+
+<sub>If the video doesn't play inline, <a href="https://github.com/rituraj1346/islet-app/raw/main/docs/islet-demo.mp4">download / watch it here</a>.</sub>
 
 Islet is a little pill that sits at the top of your screen. **Hover it** to open a music card; move
 away and it tucks itself back in. Everything else — focus, notes, AI, volume, sharing — opens from
